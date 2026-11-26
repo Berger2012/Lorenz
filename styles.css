@@ -208,3 +208,15 @@ header{position:relative;z-index:30}
 .top nav a{white-space:nowrap}
 @media(max-width:1180px){.top{flex-wrap:wrap;padding:12px 0;gap:10px}.top nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:22px;padding-bottom:8px;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}.drop-menu{display:none!important}.drop>a:after{content:""}
 .tree-grid{grid-template-columns:1fr;gap:10px}.tree-wrap{max-width:560px}}
+.about-tags{list-style:none;padding:0;margin:6px 0 22px;display:flex;flex-wrap:wrap;gap:8px}
+.about-tags li{font-size:13px;padding:5px 11px;border:1px solid #9fb5a6;border-radius:20px;color:#2c4a3e;background:#f8f7f0}
+.fp-holistic{background:linear-gradient(135deg,#0f3d34,#071f1d);color:#eef4e8;padding:clamp(60px,8vw,100px) 0}
+.fp-holistic .label{color:var(--mint)}
+.fp-holistic-lead{max-width:680px;color:#d3e2d6;margin-bottom:34px}
+.fp-holistic-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fp-holistic-grid article{border:1px solid #9bfbd333;border-radius:6px;padding:28px;background:#04151466}
+.fp-holistic-grid .fp-num{color:#e8ba70}
+.fp-holistic-grid h3{font-size:28px;margin:12px 0 10px}
+.fp-holistic-grid p{color:#c9d6cc;font-size:16px}
+.fp-holistic .fp-note{color:#a9bfb2}
+@media(max-width:800px){.fp-holistic-grid{grid-template-columns:1fr}}
