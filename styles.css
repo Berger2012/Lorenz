@@ -205,3 +205,6 @@ header{position:relative;z-index:30}
 @media(max-width:700px){.tl{max-width:132px;padding:4px 8px}.tl b{font-size:13px}.tl small{display:none}
 .tl[data-b=geist],.tl[data-b=cranio],.tl[data-b=akup]{transform:translate(-50%,calc(-100% - 14px));text-align:center}
 .tl-b{transform:translate(-50%,16px)}.tl-r{transform:translate(14px,-50%)}.tree-wrap{margin-top:30px}}
+.top nav a{white-space:nowrap}
+@media(max-width:1180px){.top{flex-wrap:wrap;padding:12px 0;gap:10px}.top nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:22px;padding-bottom:8px;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}.drop-menu{display:none!important}.drop>a:after{content:""}
+.tree-grid{grid-template-columns:1fr;gap:10px}.tree-wrap{max-width:560px}}
